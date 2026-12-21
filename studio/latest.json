@@ -1,0 +1,14 @@
+{
+  "app": "funbot-studio",
+  "version": "0.7.14",
+  "file": "FunBot_0.7.14_x64-setup.exe",
+  "size": 46832725,
+  "sha256": "7912b422f1957b601978b8c01d0415c5f0aed50735e437ee3bcf0595375ec409",
+  "sig": "RwewF6/Izhvbm475JcMYfMhyT92YjXG9FKMZBKKFi5nPYS6Lvxuc/9of2MccB4SvJN6SuKhxGMAJDym1Dz1qCg==",
+  "notes": [
+    "The first early access build of FunBot Studio."
+  ],
+  "pub_date": "2026-12-21T07:30:45.793Z",
+  "min_supported": "0.0.0",
+  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.14/FunBot_0.7.14_x64-setup.exe"
+}
