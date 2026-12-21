@@ -1,14 +1,18 @@
 {
   "app": "funbot-studio",
-  "version": "0.7.14",
-  "file": "FunBot_0.7.14_x64-setup.exe",
-  "size": 46832725,
-  "sha256": "7912b422f1957b601978b8c01d0415c5f0aed50735e437ee3bcf0595375ec409",
-  "sig": "RwewF6/Izhvbm475JcMYfMhyT92YjXG9FKMZBKKFi5nPYS6Lvxuc/9of2MccB4SvJN6SuKhxGMAJDym1Dz1qCg==",
+  "version": "0.7.15",
+  "file": "FunBot_0.7.15_x64-setup.exe",
+  "size": 47068076,
+  "sha256": "689fe26321d25e022c17f1f4ad6b04bff564ad722dc0dc55b02b1354f45ed266",
+  "sig": "jA28iIxuKqUvSd2jlSZh6HY0pfJbpxrRdxtPIe329jU3teQ/pcZBsrgLVRPqrjt0aWxMHlsdvQR/yZpwhfmHDg==",
   "notes": [
-    "The first early access build of FunBot Studio."
+    "Sign in with your FunBot account when Studio first opens.",
+    "Pick 1440p or 4K once Studio has checked your graphics card.",
+    "Removing a source: clearer messages, plus the Delete key and right-click.",
+    "Studio stays responsive while it checks stats and browser sources.",
+    "The Stream Deck plugin now comes with Studio."
   ],
-  "pub_date": "2026-12-21T07:30:45.793Z",
+  "pub_date": "2026-12-21T21:49:46.675Z",
   "min_supported": "0.0.0",
-  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.14/FunBot_0.7.14_x64-setup.exe"
+  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.15/FunBot_0.7.15_x64-setup.exe"
 }
