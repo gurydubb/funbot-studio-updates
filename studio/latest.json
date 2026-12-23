@@ -1,18 +1,18 @@
 {
   "app": "funbot-studio",
-  "version": "0.7.16",
-  "file": "FunBot_0.7.16_x64-setup.exe",
-  "size": 47220220,
-  "sha256": "fd91f7decc008bb3a178571c54eee7aa4c02c09a9a86d7a7b3d9da35a8be2b8d",
-  "sig": "zo5ak2IFKUgwX/zuXUvMdTdWrxRdMy4+9PgFjmfQFVMX4KmiXHkMO+0rBy5ZdEJh1+PhC3vhLOwMTJ8/AplLCA==",
+  "version": "0.7.17",
+  "file": "FunBot_0.7.17_x64-setup.exe",
+  "size": 47705520,
+  "sha256": "1759e68e427acfc124686e15cc622d87166865b0bb95860f3a2efef2aad18c86",
+  "sig": "owJjxTNx2BHQy99iVlKjfM2qCQMN1T/dUrPH1Aam68qYQNPejMEmtSezvM1qm/iyfNHHMj8dEYU80Gtj9sqSAQ==",
   "notes": [
-    "Start stream turns Studio's sound on. Mute your mic's row first if you don't want it heard.",
-    "A mic you mute with a key now stays muted when you move a volume slider.",
-    "Start stream says \"Starting…\" until you're on air, and a second press can't start another stream.",
-    "Import & export is one window for OBS, Streamlabs and FunBot setups. Pick a file, no typing.",
-    "Easier setup: scene transitions by your scenes, bigger corners to grab, and settings that survive a crash."
+    "Replays: save the last moments, pick the part and play it on stream. Studio Mode lines up what comes next.",
+    "When a game or window you're showing closes, the rest of your picture keeps moving.",
+    "Undo and Redo for sources. Copy a source into any scene. Scene changes no longer blink.",
+    "Start stream no longer turns sound on by itself. Press X while live and Studio asks first.",
+    "Mics: the mute key puts each mic back as it was, and Studio waits for your mic instead of switching."
   ],
-  "pub_date": "2026-12-22T05:14:57.835Z",
+  "pub_date": "2026-12-23T22:02:20.843Z",
   "min_supported": "0.0.0",
-  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.16/FunBot_0.7.16_x64-setup.exe"
+  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.17/FunBot_0.7.17_x64-setup.exe"
 }
