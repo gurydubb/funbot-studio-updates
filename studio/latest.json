@@ -1,18 +1,18 @@
 {
   "app": "funbot-studio",
-  "version": "0.7.17",
-  "file": "FunBot_0.7.17_x64-setup.exe",
-  "size": 47705520,
-  "sha256": "1759e68e427acfc124686e15cc622d87166865b0bb95860f3a2efef2aad18c86",
-  "sig": "owJjxTNx2BHQy99iVlKjfM2qCQMN1T/dUrPH1Aam68qYQNPejMEmtSezvM1qm/iyfNHHMj8dEYU80Gtj9sqSAQ==",
+  "version": "0.7.18",
+  "file": "FunBot_0.7.18_x64-setup.exe",
+  "size": 47747473,
+  "sha256": "12c9d2b71dee114178e92d6ac795cf91002e91a9f5c5b1917a2140b86813454f",
+  "sig": "FAvpvZrqMa1YgaCk7Rs9otsekYtNiHneSyazSCqyJNHXfFXxjdlI5QXdI6F21eLUA5B766ZCBSmG28Poc3WYBg==",
   "notes": [
-    "Replays: save the last moments, pick the part and play it on stream. Studio Mode lines up what comes next.",
-    "When a game or window you're showing closes, the rest of your picture keeps moving.",
-    "Undo and Redo for sources. Copy a source into any scene. Scene changes no longer blink.",
-    "Start stream no longer turns sound on by itself. Press X while live and Studio asks first.",
-    "Mics: the mute key puts each mic back as it was, and Studio waits for your mic instead of switching."
+    "A WebM with see-through parts now shows the scene behind it, as a source and as a stinger.",
+    "Move a panel by its name, and drag the lines between panels to resize them.",
+    "Retro Studio: a second look with menus along the top. Try it, keep it or go back.",
+    "A mic or headset you move to another USB port is found again.",
+    "Desktop audio can be in the Audio Mixer once."
   ],
-  "pub_date": "2026-12-23T22:02:20.843Z",
+  "pub_date": "2026-12-24T21:55:49.997Z",
   "min_supported": "0.0.0",
-  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.17/FunBot_0.7.17_x64-setup.exe"
+  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.18/FunBot_0.7.18_x64-setup.exe"
 }
