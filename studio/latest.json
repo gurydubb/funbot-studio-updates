@@ -1,18 +1,14 @@
 {
   "app": "funbot-studio",
-  "version": "0.7.18",
-  "file": "FunBot_0.7.18_x64-setup.exe",
-  "size": 47747473,
-  "sha256": "12c9d2b71dee114178e92d6ac795cf91002e91a9f5c5b1917a2140b86813454f",
-  "sig": "FAvpvZrqMa1YgaCk7Rs9otsekYtNiHneSyazSCqyJNHXfFXxjdlI5QXdI6F21eLUA5B766ZCBSmG28Poc3WYBg==",
+  "version": "0.7.19",
+  "file": "FunBot_0.7.19_x64-setup.exe",
+  "size": 47758015,
+  "sha256": "f4650b654fce8648a080545030a978311f717dfd1164dd1aba99c24adffe999b",
+  "sig": "CsOttaPXpcbCeLNHZMURpODgiA+RnbikVG9TZmRriF1Ed2uIxDBK4/rI1GpfE8a6YnZk9csqzi++i2Q/Jp3DCA==",
   "notes": [
-    "A WebM with see-through parts now shows the scene behind it, as a source and as a stinger.",
-    "Move a panel by its name, and drag the lines between panels to resize them.",
-    "Retro Studio: a second look with menus along the top. Try it, keep it or go back.",
-    "A mic or headset you move to another USB port is found again.",
-    "Desktop audio can be in the Audio Mixer once."
+    "Start stream works again in the box that asks where you're streaming to. Before, pressing it there did nothing."
   ],
-  "pub_date": "2026-12-24T21:55:49.997Z",
+  "pub_date": "2026-12-25T03:44:59.693Z",
   "min_supported": "0.0.0",
-  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.18/FunBot_0.7.18_x64-setup.exe"
+  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.19/FunBot_0.7.19_x64-setup.exe"
 }
