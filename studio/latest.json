@@ -1,14 +1,18 @@
 {
   "app": "funbot-studio",
-  "version": "0.7.19",
-  "file": "FunBot_0.7.19_x64-setup.exe",
-  "size": 47758015,
-  "sha256": "f4650b654fce8648a080545030a978311f717dfd1164dd1aba99c24adffe999b",
-  "sig": "CsOttaPXpcbCeLNHZMURpODgiA+RnbikVG9TZmRriF1Ed2uIxDBK4/rI1GpfE8a6YnZk9csqzi++i2Q/Jp3DCA==",
+  "version": "0.7.20",
+  "file": "FunBot_0.7.20_x64-setup.exe",
+  "size": 47795833,
+  "sha256": "52b784d95464e4d6f675faa759d5063c13814d0b3957f3a1d154530d0d36d1d7",
+  "sig": "7vcUcU9vhZPLxrXHrqmdMvWED1PNVJ6h2yeEAFmbUhHCXv3ZNPsQR4cvcvIyDXObcwE/R/mT5kV8S12T/69pBQ==",
   "notes": [
-    "Start stream works again in the box that asks where you're streaming to. Before, pressing it there did nothing."
+    "On Kick, Save key keeps your server address, and Save address keeps your key.",
+    "The site you connected is your main place to stream to. Studio no longer takes it to be Twitch.",
+    "On a new PC, FunBot comes on by himself once your overlay is published. Or go live without him.",
+    "Studio says CONNECTING until a site takes your stream, and tells you in red when it can't get through.",
+    "Settings names your plan, and a second Desktop audio row says that viewers hear it twice."
   ],
-  "pub_date": "2026-12-25T03:44:59.693Z",
+  "pub_date": "2026-12-25T06:42:08.364Z",
   "min_supported": "0.0.0",
-  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.19/FunBot_0.7.19_x64-setup.exe"
+  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.20/FunBot_0.7.20_x64-setup.exe"
 }
