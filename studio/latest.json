@@ -1,18 +1,18 @@
 {
   "app": "funbot-studio",
-  "version": "0.7.20",
-  "file": "FunBot_0.7.20_x64-setup.exe",
-  "size": 47795833,
-  "sha256": "52b784d95464e4d6f675faa759d5063c13814d0b3957f3a1d154530d0d36d1d7",
-  "sig": "7vcUcU9vhZPLxrXHrqmdMvWED1PNVJ6h2yeEAFmbUhHCXv3ZNPsQR4cvcvIyDXObcwE/R/mT5kV8S12T/69pBQ==",
+  "version": "0.8.0",
+  "file": "FunBot_0.8.0_x64-setup.exe",
+  "size": 48478753,
+  "sha256": "caf269d906d3324a0bac2ddfa85372396e9711c71fece405f5ac35468c21292a",
+  "sig": "lkzYam8IdcqTSom/Ch6RjzrOkCbZiw3AFUdWDfbgFirq5jzHS+myKl8UZGyWRvaoEJD3hE30EqkAdHZg8qBXCA==",
   "notes": [
-    "On Kick, Save key keeps your server address, and Save address keeps your key.",
-    "The site you connected is your main place to stream to. Studio no longer takes it to be Twitch.",
-    "On a new PC, FunBot comes on by himself once your overlay is published. Or go live without him.",
-    "Studio says CONNECTING until a site takes your stream, and tells you in red when it can't get through.",
-    "Settings names your plan, and a second Desktop audio row says that viewers hear it twice."
+    "A BRB key and button: your BRB screen comes up, and viewers stop hearing your mic and your PC.",
+    "A mixer with its own track for each sound, and sound you can set for each scene.",
+    "Stream delay, with a button that ends it for viewers at once.",
+    "Markers in your recordings. And Studio never deletes a recording.",
+    "Green screen and color correction for your camera. Coming from OBS works better, and about a hundred fixes."
   ],
-  "pub_date": "2026-12-25T06:42:08.364Z",
+  "pub_date": "2026-12-30T11:20:58.679Z",
   "min_supported": "0.0.0",
-  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.7.20/FunBot_0.7.20_x64-setup.exe"
+  "download": "https://github.com/gurydubb/funbot-studio-updates/releases/download/studio-v0.8.0/FunBot_0.8.0_x64-setup.exe"
 }
